@@ -21,4 +21,4 @@ function setTab(active, inactive, showEl, hideEl) {
 
 productTab.addEventListener('click', () => setTab(productTab, imagesTab, productContent, imagesContent));
 
-imagesTab.addEventListener('click', () => setTab(imagesTab, productTab, imagesContent, productContent));
+imagesTab.addEventListener('click', () => setTab(imagesTab, productTab, imagesContent, ));
